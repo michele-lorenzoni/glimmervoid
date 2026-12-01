@@ -12,6 +12,7 @@ bluewin.ch/de
 bluewin.ch/fr
 bwin.es/es
 chatgpt.com/fr-FR/
+chess.com/pt-BR/
 classroom.google.com/?hl=ru
 claude.com/de/
 cloud.google.com/free?hl=de
