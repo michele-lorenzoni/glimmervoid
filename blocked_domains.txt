@@ -2079,6 +2079,7 @@ exfont.com
 exif.tools
 exifremover.com
 expandi.io
+expedia.it
 expertbeacon.com
 expertclipping.com
 expertemti.com.br
