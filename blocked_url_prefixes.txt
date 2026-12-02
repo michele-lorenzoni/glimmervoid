@@ -49,6 +49,7 @@ inkscape.org/de/
 inkscape.org/es/
 ipaddress.my/ar
 ipv4.google.com/?hl=de
+is.muni.cz/th/
 jak.jp/se/
 jetbrains.com/de-de/
 jetbrains.com/ja-jp/
