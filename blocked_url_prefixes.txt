@@ -141,6 +141,7 @@ temp-mail.id/de/
 tips.clip-studio.com/es-es/
 translate.google.com/?hl=ar
 translate.google.com/intl/ko/
+translate.google.com/intl/ne/
 translate.google.com/intl/si/
 translate.google.com/intl/th/
 triumph-adler.com/ta-de-ch/
