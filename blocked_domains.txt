@@ -732,6 +732,7 @@ blockmodels.com
 blog.back4app.com
 blog.chickabug.com
 blog.flutter.wtf
+blog.forocoin.net
 blog.geekinstitute.org
 blog.lapa.ninja
 blog.leo.org
