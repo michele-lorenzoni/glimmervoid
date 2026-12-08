@@ -882,6 +882,7 @@ c13.radioboss.fm
 c99shell-r57shell.webnode.page
 c99shell.net
 ca.linkedin.com
+ca.wiktionary.org
 cadcraft.online
 cadmus.io
 caesarcipher.org
