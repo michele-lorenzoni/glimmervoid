@@ -2301,6 +2301,7 @@ flowbite-react.com
 flowbite.com
 flowchart.fun
 flowrun.io
+fluentech.org
 flufi.me
 flutlab.io
 flutter.cn
