@@ -22,6 +22,7 @@ datacamp.com/de/
 datero.md/ro/
 diplomatie.gouv.fr/fr/
 doc.qt.io/qt-6.8/ja/
+duckduckgo.com/?kad=zh_TW
 elektro-material.ch/de/
 eu.forums.blizzard.com/ru/
 excel.cloud.microsoft/de-de/
