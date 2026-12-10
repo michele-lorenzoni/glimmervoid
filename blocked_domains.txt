@@ -1220,6 +1220,7 @@ colormemine.com
 colormind.io
 colormix.app
 colorpaletted.com
+colorpalettegenerator.co
 colorpalettegenerator.io
 colorpalettegenerator.org
 colorpalettes.net
