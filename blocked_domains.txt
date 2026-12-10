@@ -1234,6 +1234,7 @@ colorscheme.dev
 colorschemelab.com
 colorschemepro.com
 colorschemer.com
+colorschemes.com
 colorspire.com
 colorstudio.online
 colorsui.com
