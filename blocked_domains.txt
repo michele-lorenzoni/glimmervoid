@@ -3944,6 +3944,7 @@ linguee.nl
 linkcheck.org
 links.kalvn.net
 linkz.ai
+linux-magazin.de
 linuxaria.com
 linuxcommandlibrary.com
 linuxconcept.com
