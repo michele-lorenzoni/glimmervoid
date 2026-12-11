@@ -67,6 +67,7 @@ meteoblue.com/sk/
 metmuseum.org/fr/
 metool.online/zh/
 microsoft.com/de-de/
+microsoft.com/fr-fr/
 migaku.com/es/
 moviewiser.com/fr/
 nafeza.gov.eg/ar/
