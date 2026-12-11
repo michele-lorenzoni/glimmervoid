@@ -2836,6 +2836,7 @@ gitranks.com
 gitread.dev
 gittyup.io
 gitzip.org
+giuseppefava.com
 giz.ai
 gizmodo.com
 glacier.org
