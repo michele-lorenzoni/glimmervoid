@@ -1576,6 +1576,7 @@ ddpoc.com
 de.bing.com
 de.book-info.com
 de.langenscheidt.com
+de.libreoffice.org
 de.m.wiktionary.org
 de.pornhub.org
 de.wikipedia.org
