@@ -1,4 +1,5 @@
 999.md/ro/
+account.adobe.com/profile?lang=ja
 adobe.com/be_fr/
 agentskillsfinder.com/vi/
 answers.microsoft.com/ja-jp/
