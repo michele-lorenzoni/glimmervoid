@@ -21,6 +21,7 @@ commonvoice.mozilla.org/ja
 commonvoice.mozilla.org/zh-CN
 datacamp.com/de/
 datero.md/ro/
+dictionary.cambridge.org/zhs
 diplomatie.gouv.fr/fr/
 doc.qt.io/qt-6.8/ja/
 duckduckgo.com/?kad=zh_TW
