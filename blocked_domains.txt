@@ -5339,6 +5339,7 @@ pixly-lovat.vercel.app
 pixmuse.com
 pixoate.com
 pixozone.com
+pixrender.it
 pixteller.com
 pizap.com
 pizzahut.pl
