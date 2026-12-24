@@ -3592,6 +3592,7 @@ it-connect.fr
 it.anotepad.com
 it.ign.com
 it.linux-terminal.com
+it.openprof.com
 ita.com
 ita.sport
 italia.hero.it
