@@ -5105,6 +5105,7 @@ particuliers.sandbox.societegenerale.fr
 partitionwizard.com
 partslogic.com
 partstree.com
+paso.it
 pass.brav.it
 pass.helvetia.it
 passo.com.tr
