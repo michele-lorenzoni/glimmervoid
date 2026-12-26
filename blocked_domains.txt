@@ -682,6 +682,7 @@ bi0s.in
 bible-expert.app
 bibleportal.com
 biblereasons.com
+biblestudytools.com
 bibliomanie.it
 bibliotheekaanzet.nl
 bibmath.net
