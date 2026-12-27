@@ -2112,6 +2112,7 @@ erosland.it
 es-la.bentley.com
 es.ccm.net
 es.gwhospital.com
+es.khanacademy.org
 es.libreoffice.org
 es.linkedin.com
 es.linux-console.net
