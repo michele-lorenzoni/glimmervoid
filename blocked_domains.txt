@@ -1792,6 +1792,7 @@ dnschecker.org
 dobreprogramy.pl
 docdownloader.com
 docfly.com
+docfoc.com
 dockerhub.com
 docklab.nl
 dockuniverse.com
