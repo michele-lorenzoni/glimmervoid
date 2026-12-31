@@ -2848,6 +2848,7 @@ get-emoji.com
 get-shell.com
 get.systems
 getapp.nl
+getartcraft.org
 getastra.com
 getdrawings.com
 getelyxai.com
