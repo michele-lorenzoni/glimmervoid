@@ -1804,6 +1804,7 @@ dktig.de
 dle.rae.es
 dnschecker.org
 dobreprogramy.pl
+doc.ubuntu-fr.org
 docdownloader.com
 docfly.com
 docfoc.com
